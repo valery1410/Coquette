@@ -31,3 +31,13 @@ padding: 25%;
 .letra{
   font-size: 25px;
 }
+.btn.btn-primary{
+background-color:  #911a27;
+border-color: #911a27;
+color: white;
+}
+.btn.btn-primary:hover{
+background-color: #365300;
+border-color: #365300;
+color: white;
+}
